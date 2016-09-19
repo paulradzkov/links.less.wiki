@@ -1,6 +1,6 @@
 ## Подготовка к первой публикации
 
-- [x] добавить в корень проекта `.editorconfig` [http://editorconfig.org/]() и убедиться, что код отформатирован по этим правилам. [Пример моего конфига](https://github.com/paulradzkov/flxgrid.css/blob/master/.editorconfig).
+- [x] добавить в корень проекта `.editorconfig` [http://editorconfig.org/](http://editorconfig.org/) и убедиться, что код отформатирован по этим правилам. [Пример моего конфига](https://github.com/paulradzkov/flxgrid.css/blob/master/.editorconfig).
 - [x] создать или отредактировать `package.json`
 - [x] создать или отредактировать `bower.json`
 - [x] проверить `.gitignore`
