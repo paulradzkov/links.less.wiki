@@ -14,7 +14,7 @@
 
 ## После первой публикации
 
-- [ ] добавить бэджи в `README.md` — [https://badge.fury.io](badges)
+- [ ] добавить бэджи в `README.md` — [https://badge.fury.io](https://badge.fury.io)
 - [ ] добавить в `README.md` ссылки на подключаемые из CDN релизные файлы — [https://unpkg.com/](unpkg) 
 
 ## Создание нового релиза
